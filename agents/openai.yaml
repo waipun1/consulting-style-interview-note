@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expert / Management Interview Notes"
+  short_description: "Turn transcripts and raw notes into consulting interview notes"
+  default_prompt: "Consolidate the uploaded transcript and raw interview notes into comprehensive, structured interview notes. Flag material inconsistencies for clarification and include explicit client asks and agreed follow-ups for management interviews when applicable."
